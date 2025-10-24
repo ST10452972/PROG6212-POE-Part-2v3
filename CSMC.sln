@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSMC", "CSMC\CSMC.csproj", "{419FCE86-BE19-4AD6-B42E-4839F23D382F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{419FCE86-BE19-4AD6-B42E-4839F23D382F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{419FCE86-BE19-4AD6-B42E-4839F23D382F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{419FCE86-BE19-4AD6-B42E-4839F23D382F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{419FCE86-BE19-4AD6-B42E-4839F23D382F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {15ABC828-8D6E-4AE2-B210-B3D003E8F46C}
+	EndGlobalSection
+EndGlobal
